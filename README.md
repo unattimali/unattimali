@@ -161,11 +161,16 @@ learning beyond the classroom.
 
 <br/>
 
-<img width="85%" src="https://github-readme-stats.vercel.app/api?username=unattimali&show_icons=true&theme=default&hide_border=true&title_color=B18AD8&icon_color=C69AE6&text_color=777777&bg_color=FFF9FD"/>
 
-<br/><br/>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3&section=header" width="65%" />
+</p>
 
-<img width="75%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=unattimali&layout=compact&hide_border=true&title_color=B18AD8&text_color=777777&bg_color=FFF9FD"/>
+<p align="center">
+  <i>🌷 growing, learning, and building something new every day.</i>
+</p>
+
+<br/>
 
 </div>
 
