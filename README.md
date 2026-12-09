@@ -1,152 +1,174 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=6,12,20,24&text=Unnati%20Mali&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20AI%20Enthusiast%20%7C%20Creative%20Builder&descAlignY=58&descSize=17"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Hey+there!+Welcome+to+my+GitHub+%F0%9F%91%8B;BCA+Final+Year+Student+%F0%9F%8E%93;Python+%7C+SQL+%7C+Web+Development;Exploring+AI+%26+Generative+AI+%F0%9F%A4%96;Turning+Ideas+Into+Real+Projects+%E2%9C%A8" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=20,24,26,30&height=180&section=header&text=Unnati%20Mali&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=45"/>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=unattimali&label=PROFILE+VIEWS&color=9B72CF&style=for-the-badge" />
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=3000&pause=1200&color=B18AD8&center=true&vCenter=true&width=500&lines=welcome+to+my+little+corner+%E2%9C%BF;BCA+student+%7C+developer+in+progress;dreaming+%E2%80%A2+designing+%E2%80%A2+developing;learning+something+new+every+day+%E2%99%A1" />
+
+<br/>
+
+˚ ༘♡ ⋆｡˚ &nbsp; ✧ &nbsp; 🌷 &nbsp; ✧ &nbsp; ˚｡⋆ ♡˚
+
+*creating, exploring & turning little ideas into big projects.*
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-unattimali-C8A2E8?style=flat-square&logo=github&logoColor=white)](https://github.com/unattimali)
+[![Profile Views](https://komarev.com/ghpvc/?username=unattimali&color=D8B4E2&style=flat-square&label=visitors)](https://github.com/unattimali)
 
 </div>
 
 ---
-
-## 🌷 About Me
-
-```yaml
-name: Unatti Mali
-education: BCA Final-Year Student
-location: India 🇮🇳
-interests:
-  - Software Development
-  - Artificial Intelligence
-  - Generative AI
-  - UI/UX Design
-  - Database Management
-currently_learning:
-  - Python
-  - SQL
-  - JavaScript
-  - React Native
-  - AI & GenAI
-```
-
-💜 I love transforming ideas into practical digital products.
-
-🤖 Exploring AI-powered applications and automation.
-
-💻 Building web and mobile applications.
-
-🎨 Interested in creative interfaces and UI/UX.
-
-🚀 My goal is to become an AI-focused Software Engineer.
-
----
-
-## ✨ What I'm Working On
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/01-JARVIS_AI_Assistant-9B72CF?style=for-the-badge&logo=probot&logoColor=white"/>
-<img src="https://img.shields.io/badge/02-PaisaPop-BA8FEA?style=for-the-badge&logo=react&logoColor=white"/>
-<img src="https://img.shields.io/badge/03-AI_Projects-C084FC?style=for-the-badge&logo=python&logoColor=white"/>
+### ୨୧ a little introduction ୨୧
 
 </div>
 
----
+<img align="right" width="145" src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif"/>
 
-## 🛠️ My Tech Universe
+hi, i'm **Unatti**! ♡
 
-<div align="center">
+a BCA final-year student from India, interested in technology, creativity and building things that make life easier.
 
-### 👩‍💻 Programming
-
-<img src="https://skillicons.dev/icons?i=python,java,c,js&theme=dark"/>
-
-### 🌐 Web & App Development
-
-<img src="https://skillicons.dev/icons?i=html,css,react,flask&theme=dark"/>
-
-### 🗄️ Database & Development Tools
-
-<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,figma&theme=dark"/>
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/unattimali">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=unattimali&repo=JARVIS&theme=tokyonight&hide_border=true"/>
-</a>
-
-</div>
-
-Explore my repositories for more projects, experiments and development work.
-
----
-
-## 🤖 AI & GenAI Journey
-
-<img align="right" width="120" src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif"/>
-
-- Generative AI
-- Prompt Engineering
-- AI Automation
-- Machine Learning Fundamentals
-- AI-powered Applications
+- 🎓 Learning software development.
+- 💻 Exploring Python, SQL & web development.
+- 🤖 Curious about AI and Generative AI.
+- 🎨 Interested in UI/UX and creative interfaces.
+- 🌱 Always experimenting with new ideas.
+- ✨ Believer in learning by building.
 
 <br clear="right"/>
 
 ---
 
-## 🏆 Certifications & Achievements
+<div align="center">
 
-- 🏅 IBM Learning Certificates
-- 🏅 Microsoft Learning Certificates
-- 🏅 Forage – Using AI in the Workplace Job Simulation
-- 💻 Practical Development Projects
+### 🌸 currently in my learning era
+
+</div>
+
+| 🌷 Exploring | 💜 Building |
+|:---|:---|
+| Artificial Intelligence | JARVIS AI Assistant |
+| Generative AI | PaisaPop |
+| Python & SQL | Practical coding projects |
+| UI/UX Design | Creative interfaces |
+| Web Development | Personal portfolio |
 
 ---
 
-## 📊 GitHub Analytics
+<div align="center">
+
+### ♡ things i create ♡
+
+*little ideas, real implementations.*
+
+</div>
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+### 🤖 JARVIS AI Assistant
+
+An AI assistant project exploring intelligent assistance and automation.
+
+`Python` · `AI`
+
+</td>
+<td width="50%" align="center">
+
+### 💸 PaisaPop
+
+A Gen Z-inspired personal finance management app.
+
+`React Native` · `Expo`
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+### 🛍️ CampusMarket
+
+A student-focused marketplace project.
+
+`Web Development`
+
+</td>
+<td width="50%" align="center">
+
+### 📊 Risk Predictor
+
+A social media addiction risk prediction project.
+
+`Python` · `Data Science`
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=unattimali&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=unattimali&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/><br/>
-
-<img width="85%" src="https://streak-stats.demolab.com?user=unattimali&theme=tokyonight&hide_border=true"/>
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=unattimali&theme=tokyo-night&hide_border=true&area=true"/>
+[♡ Explore my repositories ♡](https://github.com/unattimali?tab=repositories)
 
 </div>
 
 ---
 
-## 🌐 Let's Connect
+<div align="center">
+
+### 🧸 my little tech corner
+
+*tools and technologies i'm exploring*
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=python,java,c,js,html,css,mysql,react,git,github,figma,vscode&theme=light" />
+
+</div>
+
+---
 
 <div align="center">
 
-<a href="https://github.com/unattimali">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+### 🎀 certificates & experiences
+
+learning beyond the classroom.
+
+<br/>
+
+✧ IBM learning certificates
+
+✧ Microsoft learning certificates
+
+✧ Forage — Using AI in the Workplace Job Simulation
+
+✧ Practical development projects
+
+</div>
+
+---
+
+<div align="center">
+
+### ☁️ my GitHub garden
+
+*every contribution is a little step forward.*
+
+<br/>
+
+<img width="85%" src="https://github-readme-stats.vercel.app/api?username=unattimali&show_icons=true&theme=default&hide_border=true&title_color=B18AD8&icon_color=C69AE6&text_color=777777&bg_color=FFF9FD"/>
 
 <br/><br/>
 
-### 💜 Keep Learning. Keep Building. Keep Growing.
-
-*Thanks for visiting my little corner of GitHub!*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20,24&height=120&section=footer"/>
+<img width="75%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=unattimali&layout=compact&hide_border=true&title_color=B18AD8&text_color=777777&bg_color=FFF9FD"/>
 
 </div>
+
+---
+
+<div
