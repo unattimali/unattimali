@@ -1,116 +1,132 @@
-<!-- ✿ Pinterest-aesthetic profile README for github.com/unattimali ✿ -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=F4C2C2&height=220&section=header&text=Hi%2C%20I'm%20Unnati%20%E2%9C%BF&fontSize=46&fontColor=6B4A5A&animation=fadeIn&fontAlignY=38&desc=BCA%20Student%20%C2%B7%20Builder%20%C2%B7%20Dreamer&descSize=18&descColor=8A6A7A&descAlignY=60" width="100%" alt="header"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&duration=3200&pause=900&color=D4829C&center=true&vCenter=true&width=520&height=45&lines=Building+apps+that+feel+good+%F0%9F%8C%B8;Currently+crafting+PaisaPop+%F0%9F%92%B8;AI+%C2%B7+Web+%C2%B7+Mobile+%C2%B7+Design+%E2%9C%A8;Learning+something+new+every+day+%F0%9F%8C%B7" alt="typing animation"/>
+<img src="assets/banner.svg" width="100%" alt="Unatti Mali - BCA Undergraduate at Gujarat University. Software Development, Problem Solving, AI / ML, Full-Stack."/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/BCA_Student-F4C2C2?style=for-the-badge&logoColor=white" alt="bca"/>
-<img src="https://img.shields.io/badge/Open_to_Learn-E6D5F5?style=for-the-badge&logoColor=white" alt="learn"/>
-<img src="https://img.shields.io/badge/Coffee_%26_Code-F5E1C8?style=for-the-badge&logo=buymeacoffee&logoColor=8A6A4A" alt="coffee"/>
-<img src="https://img.shields.io/badge/Made_in_India-D9E8D0?style=for-the-badge&logoColor=white" alt="india"/>
+<img src="assets/badge-education.svg" alt="Education: BCA, Gujarat University"/>
+<img src="assets/badge-focus.svg" alt="Focus: Full-Stack and AI Development"/>
+<img src="assets/badge-mindset.svg" alt="Mindset: Code, Build, Learn"/>
+
+<br/><br/>
+
+<a href="https://github.com/unattimali?tab=repositories"><img src="assets/btn-github.svg" alt="GitHub repositories"/></a>
+<a href="mailto:unattimali@gmail.com"><img src="assets/btn-email.svg" alt="Email Unatti"/></a>
 
 </div>
 
 <br/>
 
-## 🌷 About Me
+## ✦ About Me
 
-> *"Small steps every day, big dreams always."*
+I'm **Unatti Mali**, a **BCA student at Gujarat University** in Gandhinagar, India, working towards becoming a **Full-Stack / AI Software Developer**.
 
-- 🎓 BCA student who loves turning ideas into real apps
-- 🌱 Currently building **PaisaPop**, a money and expense app *(in development 🚧)*
-- 🤖 Exploring AI projects like **JARVIS**
-- 🎨 I care about clean, soft and thoughtful design
-- 📫 Reach me through GitHub
+I enjoy turning ideas into working software and learning by building real-world projects. Right now I'm building **PaisaPop**, a personal finance app, and developing **JARVIS**, a voice-enabled AI assistant in Python.
 
+I've completed Microsoft certifications in **Azure Machine Learning, Responsible AI and Power BI**, and I'm looking for a **software development or AI internship** where I can contribute, learn and grow.
+
+**Languages spoken:** English · Hindi · Gujarati
+
+## 🛠️ Tech Stack
+
+### Languages & Markup
+
+<img src="assets/tiles-langs.svg" alt="Python, JavaScript, Java, C, SQL, HTML, CSS"/>
+
+`Programming:` Python · JavaScript · Java · C · SQL<br/>
+`Markup & Styling:` HTML · CSS
+
+### Frameworks & Databases
+
+<img src="assets/tiles-frameworks.svg" alt="React Native, Expo, MySQL"/>
+
+`Mobile:` React Native · Expo<br/>
+`Database:` MySQL
+
+### Developer Tools
+
+<img src="assets/tiles-tools.svg" alt="VS Code, Git, GitHub, Figma"/>
+
+`Tools:` Visual Studio Code · Git · GitHub · Figma
+
+### Technical Foundations
+
+`Responsive Design` · `Problem Solving` · `Power BI` · `Azure Machine Learning (basics)` · `Responsible AI Principles`
+
+## 📂 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/unattimali/paisapop"><img src="assets/project-paisapop.svg" width="32%" alt="PaisaPop - Gen Z personal finance app built with React Native, JavaScript and Expo"/></a>
+  <a href="https://github.com/unattimali/jarvis-ai"><img src="assets/project-jarvis.svg" width="32%" alt="JARVIS AI Assistant - voice-controlled desktop assistant built with Python"/></a>
+  <a href="https://github.com/unattimali/amazon-clone"><img src="assets/project-amazon-clone.svg" width="32%" alt="Amazon Clone - responsive e-commerce front end built with HTML, CSS and JavaScript"/></a>
+</p>
+
+<details>
+<summary><b><a href="https://github.com/unattimali/paisapop">PaisaPop</a></b> — Features & technical highlights</summary>
 <br/>
 
-## 💸 Currently Building: PaisaPop
+- Gen Z personal finance app built with **React Native, JavaScript and Expo**
+- Includes a web landing page alongside the mobile app
+- Currently under active development 🚧
 
-<div align="center">
+</details>
 
-| 🌸 Status | ✨ Details |
-|:---:|:---:|
-| **Stage** | 🚧 Under development |
-| **Stack** | React Native · Expo |
-| **Goal** | Make tracking money simple and pretty |
-
-<!-- Add your screenshots below once the app runs.
-     1. Create a folder called "screenshots" in the PaisaPop repo
-     2. Upload your images there
-     3. Replace the links below with your own image paths -->
-
-<img src="https://placehold.co/220x440/F4C2C2/6B4A5A?text=PaisaPop%0AHome" width="170" alt="home screen"/>
-&nbsp;&nbsp;
-<img src="https://placehold.co/220x440/E6D5F5/6B4A5A?text=PaisaPop%0AExpenses" width="170" alt="expenses screen"/>
-&nbsp;&nbsp;
-<img src="https://placehold.co/220x440/D9E8D0/6B4A5A?text=PaisaPop%0AInsights" width="170" alt="insights screen"/>
-
-</div>
-
+<details>
+<summary><b><a href="https://github.com/unattimali/jarvis-ai">JARVIS AI Assistant</a></b> — Features & technical highlights</summary>
 <br/>
 
-## 🛠️ My Toolkit
+- Voice-controlled desktop assistant in **Python** that understands spoken commands and performs tasks
+- Uses **speech recognition** with AI features and automation such as opening apps, searching the web and answering queries
+- Managed with **Git and GitHub**, with regular commits and version history
+- Currently in progress
 
-<div align="center">
+</details>
 
-<img src="https://img.shields.io/badge/Python-F4C2C2?style=for-the-badge&logo=python&logoColor=6B4A5A"/>
-<img src="https://img.shields.io/badge/JavaScript-F5E1C8?style=for-the-badge&logo=javascript&logoColor=6B4A5A"/>
-<img src="https://img.shields.io/badge/React_Native-E6D5F5?style=for-the-badge&logo=react&logoColor=6B4A5A"/>
-<img src="https://img.shields.io/badge/Expo-D9E8D0?style=for-the-badge&logo=expo&logoColor=6B4A5A"/>
-<img src="https://img.shields.io/badge/Flask-F4C2C2?style=for-the-badge&logo=flask&logoColor=6B4A5A"/>
-<img src="https://img.shields.io/badge/Figma-E6D5F5?style=for-the-badge&logo=figma&logoColor=6B4A5A"/>
-<img src="https://img.shields.io/badge/Git-F5E1C8?style=for-the-badge&logo=git&logoColor=6B4A5A"/>
-<img src="https://img.shields.io/badge/VS_Code-D9E8D0?style=for-the-badge&logo=visualstudiocode&logoColor=6B4A5A"/>
-
-</div>
-
+<details>
+<summary><b><a href="https://github.com/unattimali/amazon-clone">Amazon Clone</a></b> — Features & technical highlights</summary>
 <br/>
 
-## 📊 GitHub Stats
+- Fully **responsive e-commerce front end** that adapts to mobile, tablet and desktop screens
+- Product grid, navigation bar and interactive elements implemented with **JavaScript**
+- Strengthened UI design, **Flexbox/Grid** layout and **DOM manipulation** skills
 
-<div align="center">
+</details>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=unattimali&show_icons=true&hide_border=true&bg_color=FFF5F0&title_color=D4829C&icon_color=B8A1E3&text_color=6B4A5A" alt="stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=unattimali&layout=compact&hide_border=true&bg_color=FFF5F0&title_color=D4829C&text_color=6B4A5A" alt="languages"/>
+> Projects are personal and academic builds, not production systems.
 
-<br/>
+## 🎓 Education
 
-<img src="https://streak-stats.demolab.com?user=unattimali&hide_border=true&background=FFF5F0&ring=D4829C&fire=F4A6B8&currStreakNum=6B4A5A&currStreakLabel=D4829C&sideNums=6B4A5A&sideLabels=B8A1E3&dates=8A6A7A" alt="streak"/>
+| Qualification | Institution | Year |
+|:---|:---|:---:|
+| **Bachelor of Computer Applications (BCA)** | Gujarat University | 2024 – Present *(Expected 2027)* |
+| **Higher Secondary (HSC)** — 76% | MB Patel English Medium School | 2024 |
+| **Secondary (SSC)** — 57% | MB Patel English Medium School | 2022 |
 
-</div>
+## 🏅 Certifications
 
-<br/>
+- **AI Careers for Women Program** — Microsoft, SAP & Edunet Foundation
+- **Explore Azure Machine Learning Workspace Resources and Assets** — Microsoft
+- **Embrace Responsible AI Principles and Practices** — Microsoft
+- **Microsoft 365 Copilot: Executive Use Case** — Microsoft
+- **Power BI** — verified credential
+- **Data Literacy Badge** — verified credential
+- **Forage** — verified credential
 
-## 🌼 Featured Projects
+## 🌟 Activities & Achievements
 
-<div align="center">
+- **National Service Scheme (NSS)** — certificate of participation
+- **Futuristic Quantum Coders** — tech quiz participation
+- **NoobSyncHI** — participation certificate
+- **Brand Parenting and Tagline Challenge** — participation certificates
 
-<a href="https://github.com/unattimali/paisapop"><img src="https://github-readme-stats.vercel.app/api/pin/?username=unattimali&repo=paisapop&hide_border=true&bg_color=FFF5F0&title_color=D4829C&icon_color=B8A1E3&text_color=6B4A5A"/></a>
-<a href="https://github.com/unattimali/jarvis-ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=unattimali&repo=jarvis-ai&hide_border=true&bg_color=FFF5F0&title_color=D4829C&icon_color=B8A1E3&text_color=6B4A5A"/></a>
+## 🌱 Currently Learning
 
-</div>
+`Artificial Intelligence` · `Software Development` · `Full-Stack Development` · `Mobile App Development`
 
-<br/>
+## 📈 GitHub Activity
 
-## 🎯 Goals for This Year
+<p align="center">
+  <a href="https://github.com/unattimali"><img src="https://ghchart.rshah.org/8b5cf6/unattimali" width="95%" alt="Unatti Mali's GitHub contribution chart"/></a>
+</p>
 
-- [x] Start building PaisaPop
-- [ ] Launch PaisaPop's first version 💸
-- [ ] Contribute to open source 🌍
-- [ ] Learn something new every month 📚
-- [ ] Keep my GitHub streak alive 🔥
-
-<br/>
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=16&duration=4000&pause=1500&color=B8A1E3&center=true&vCenter=true&width=480&lines=Thanks+for+stopping+by!+%F0%9F%8C%B8;Let's+build+something+beautiful+together+%E2%9C%A8" alt="footer typing"/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=F4C2C2&height=120&section=footer" width="100%" alt="footer"/>
-
-</div>
+<img src="assets/footer.svg" width="100%" alt="Small steps every day, big dreams always. Unatti Mali, @unattimali"/>
