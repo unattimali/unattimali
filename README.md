@@ -1,68 +1,57 @@
-<div align="center">
-
-<img src="assets/banner.svg" width="100%" alt="Unatti Mali - BCA Undergraduate at Gujarat University. Software Development, Problem Solving, AI / ML, Full-Stack."/>
-
-<br/>
-
-<img src="assets/badge-education.svg" alt="Education: BCA, Gujarat University"/>
-<img src="assets/badge-focus.svg" alt="Focus: Full-Stack and AI Development"/>
-<img src="assets/badge-mindset.svg" alt="Mindset: Code, Build, Learn"/>
-
-<br/><br/>
-
-<a href="https://github.com/unattimali?tab=repositories"><img src="assets/btn-github.svg" alt="GitHub repositories"/></a>
-<a href="mailto:unattimali@gmail.com"><img src="assets/btn-email.svg" alt="Email Unatti"/></a>
-
-</div>
-
-<br/>
-
-## ✦ About Me
-
-I'm **Unatti Mali**, a **BCA student at Gujarat University** in Gandhinagar, India, working towards becoming a **Full-Stack / AI Software Developer**.
-
-I enjoy turning ideas into working software and learning by building real-world projects. Right now I'm building **PaisaPop**, a personal finance app, and developing **JARVIS**, a voice-enabled AI assistant in Python.
-
-I've completed Microsoft certifications in **Azure Machine Learning, Responsible AI and Power BI**, and I'm looking for a **software development or AI internship** where I can contribute, learn and grow.
-
-**Languages spoken:** English · Hindi · Gujarati
-
-## 🛠️ Tech Stack
-
-### Languages & Markup
-
-<img src="assets/tiles-langs.svg" alt="Python, JavaScript, Java, C, SQL, HTML, CSS"/>
-
-`Programming:` Python · JavaScript · Java · C · SQL<br/>
-`Markup & Styling:` HTML · CSS
-
-### Frameworks & Databases
-
-<img src="assets/tiles-frameworks.svg" alt="React Native, Expo, MySQL"/>
-
-`Mobile:` React Native · Expo<br/>
-`Database:` MySQL
-
-### Developer Tools
-
-<img src="assets/tiles-tools.svg" alt="VS Code, Git, GitHub, Figma"/>
-
-`Tools:` Visual Studio Code · Git · GitHub · Figma
-
-### Technical Foundations
-
-`Responsive Design` · `Problem Solving` · `Power BI` · `Azure Machine Learning (basics)` · `Responsible AI Principles`
-
-## 📂 Featured Projects
+<h1 align="center">🌸 Hi, I'm Unatti Mali 🌸</h1>
 
 <p align="center">
-  <a href="https://github.com/unattimali/paisapop"><img src="assets/project-paisapop.svg" width="32%" alt="PaisaPop - Gen Z personal finance app built with React Native, JavaScript and Expo"/></a>
-  <a href="https://github.com/unattimali/jarvis-ai"><img src="assets/project-jarvis.svg" width="32%" alt="JARVIS AI Assistant - voice-controlled desktop assistant built with Python"/></a>
-  <a href="https://github.com/unattimali/amazon-clone"><img src="assets/project-amazon-clone.svg" width="32%" alt="Amazon Clone - responsive e-commerce front end built with HTML, CSS and JavaScript"/></a>
+  <b>💜 BCA Student @ Gujarat University &nbsp;·&nbsp; 🩷 Aspiring Full-Stack / AI Software Developer 💜</b>
 </p>
 
+<p align="center">
+  📍 Gandhinagar, Gujarat, India &nbsp;·&nbsp;
+  <a href="mailto:unattimali@gmail.com">📧 unattimali@gmail.com</a> &nbsp;·&nbsp;
+  <a href="https://github.com/unattimali?tab=repositories">🐙 My repositories</a>
+</p>
+
+```diff
++ > hello_world();
++ Small steps every day, big dreams always. ✨
+```
+
+<p align="center">✿ ･ﾟ: *✧･ﾟ:* ✿ ･ﾟ: *✧･ﾟ:* ✿</p>
+
+## 🌷 About Me
+
+> [!NOTE]
+> I'm a **BCA student at Gujarat University** working towards becoming a **Full-Stack / AI Software Developer**. I enjoy turning ideas into working software and learning by building real-world projects.
+
+> [!TIP]
+> 🎯 **Open to a software development or AI internship**, where I can contribute, learn and grow.
+
+🗣️ **Languages spoken:** English · Hindi · Gujarati
+
+<p align="center">✿ ･ﾟ: *✧･ﾟ:* ✿ ･ﾟ: *✧･ﾟ:* ✿</p>
+
+## 💜 Tech Stack
+
+| 🎀 Category | ✨ Technologies |
+|:---|:---|
+| 💻 **Languages** | Python · JavaScript · Java · C · SQL |
+| 🗄️ **Database** | MySQL |
+| 📱 **Mobile** | React Native · Expo |
+| 🌐 **Web** | HTML · CSS · Responsive Design |
+| 🛠️ **Tools & Design** | Git · GitHub · VS Code · Figma |
+| 📊 **Data & AI** | Power BI · Azure Machine Learning (basics) · Responsible AI principles |
+
+<p align="center">✿ ･ﾟ: *✧･ﾟ:* ✿ ･ﾟ: *✧･ﾟ:* ✿</p>
+
+## 🌸 Featured Projects
+
+| 🌟 Project | 📝 About | 🧰 Built with |
+|:---|:---|:---|
+| 💸 [**PaisaPop**](https://github.com/unattimali/paisapop) 🚧 | Gen Z personal finance app *(under development)* | React Native · JavaScript · Expo |
+| 🎙️ [**JARVIS AI Assistant**](https://github.com/unattimali/jarvis-ai) | Voice-controlled desktop assistant that understands spoken commands and performs tasks *(in progress)* | Python · Speech Recognition |
+| 🛒 [**Amazon Clone**](https://github.com/unattimali/amazon-clone) | Fully responsive e-commerce front end for mobile, tablet and desktop | HTML · CSS · JavaScript |
+
 <details>
-<summary><b><a href="https://github.com/unattimali/paisapop">PaisaPop</a></b> — Features & technical highlights</summary>
+<summary>💸 <b>PaisaPop</b>: click to see highlights</summary>
 <br/>
 
 - Gen Z personal finance app built with **React Native, JavaScript and Expo**
@@ -72,61 +61,68 @@ I've completed Microsoft certifications in **Azure Machine Learning, Responsible
 </details>
 
 <details>
-<summary><b><a href="https://github.com/unattimali/jarvis-ai">JARVIS AI Assistant</a></b> — Features & technical highlights</summary>
+<summary>🎙️ <b>JARVIS AI Assistant</b>: click to see highlights</summary>
 <br/>
 
 - Voice-controlled desktop assistant in **Python** that understands spoken commands and performs tasks
-- Uses **speech recognition** with AI features and automation such as opening apps, searching the web and answering queries
+- Uses speech recognition with AI features and automation, such as opening apps, searching the web and answering queries
 - Managed with **Git and GitHub**, with regular commits and version history
-- Currently in progress
 
 </details>
 
 <details>
-<summary><b><a href="https://github.com/unattimali/amazon-clone">Amazon Clone</a></b> — Features & technical highlights</summary>
+<summary>🛒 <b>Amazon Clone</b>: click to see highlights</summary>
 <br/>
 
 - Fully **responsive e-commerce front end** that adapts to mobile, tablet and desktop screens
-- Product grid, navigation bar and interactive elements implemented with **JavaScript**
+- Product grid, navigation bar and interactive elements built with **JavaScript**
 - Strengthened UI design, **Flexbox/Grid** layout and **DOM manipulation** skills
 
 </details>
 
-> Projects are personal and academic builds, not production systems.
+<p align="center">✿ ･ﾟ: *✧･ﾟ:* ✿ ･ﾟ: *✧･ﾟ:* ✿</p>
+
+## 🏅 Certifications & Achievements
+
+> [!IMPORTANT]
+> **🎓 Certifications**
+> - **AI Careers for Women Program**: Microsoft, SAP & Edunet Foundation
+> - **Explore Azure Machine Learning Workspace Resources and Assets**: Microsoft
+> - **Embrace Responsible AI Principles and Practices**: Microsoft
+> - **Microsoft 365 Copilot: Executive Use Case**: Microsoft
+> - **Power BI**: verified credential
+> - **Data Literacy Badge**: verified credential
+> - **Forage**: verified credential
+
+> [!NOTE]
+> **🌟 Activities & Achievements**
+> - **National Service Scheme (NSS)**: certificate of participation
+> - **Futuristic Quantum Coders**: tech quiz participation
+> - **NoobSyncHI**: participation certificate
+> - **Brand Parenting and Tagline Challenge**: participation certificates
+
+<p align="center">✿ ･ﾟ: *✧･ﾟ:* ✿ ･ﾟ: *✧･ﾟ:* ✿</p>
 
 ## 🎓 Education
 
-| Qualification | Institution | Year |
+| 🎀 Qualification | 🏫 Institution | 📅 Year |
 |:---|:---|:---:|
 | **Bachelor of Computer Applications (BCA)** | Gujarat University | 2024 – Present *(Expected 2027)* |
-| **Higher Secondary (HSC)** — 76% | MB Patel English Medium School | 2024 |
-| **Secondary (SSC)** — 57% | MB Patel English Medium School | 2022 |
+| **Higher Secondary (HSC)**: 76% | MB Patel English Medium School | 2024 |
+| **Secondary (SSC)**: 57% | MB Patel English Medium School | 2022 |
 
-## 🏅 Certifications
-
-- **AI Careers for Women Program** — Microsoft, SAP & Edunet Foundation
-- **Explore Azure Machine Learning Workspace Resources and Assets** — Microsoft
-- **Embrace Responsible AI Principles and Practices** — Microsoft
-- **Microsoft 365 Copilot: Executive Use Case** — Microsoft
-- **Power BI** — verified credential
-- **Data Literacy Badge** — verified credential
-- **Forage** — verified credential
-
-## 🌟 Activities & Achievements
-
-- **National Service Scheme (NSS)** — certificate of participation
-- **Futuristic Quantum Coders** — tech quiz participation
-- **NoobSyncHI** — participation certificate
-- **Brand Parenting and Tagline Challenge** — participation certificates
+<p align="center">✿ ･ﾟ: *✧･ﾟ:* ✿ ･ﾟ: *✧･ﾟ:* ✿</p>
 
 ## 🌱 Currently Learning
 
-`Artificial Intelligence` · `Software Development` · `Full-Stack Development` · `Mobile App Development`
+> [!TIP]
+> 🤖 Artificial Intelligence &nbsp;·&nbsp; 💻 Software Development &nbsp;·&nbsp; 🌐 Full-Stack Development &nbsp;·&nbsp; 📱 Mobile App Development
 
-## 📈 GitHub Activity
+<p align="center">✿ ･ﾟ: *✧･ﾟ:* ✿ ･ﾟ: *✧･ﾟ:* ✿</p>
 
-<p align="center">
-  <a href="https://github.com/unattimali"><img src="https://ghchart.rshah.org/8b5cf6/unattimali" width="95%" alt="Unatti Mali's GitHub contribution chart"/></a>
-</p>
+## 📫 Let's Connect
 
-<img src="assets/footer.svg" width="100%" alt="Small steps every day, big dreams always. Unatti Mali, @unattimali"/>
+- 📧 **Email:** [unattimali@gmail.com](mailto:unattimali@gmail.com)
+- 🐙 **GitHub:** [github.com/unattimali](https://github.com/unattimali)
+
+<p align="center"><i>💜 Thanks for stopping by! Let's build something lovely together. 💜</i></p>
